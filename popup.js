@@ -1,17 +1,21 @@
 const result = document.getElementById("result");
 const btnSend = document.getElementById("send");
 const btnConfig = document.getElementById("config");
+const btnHistory = document.getElementById("openHistory");
 
-document.getElementById("openHistory").addEventListener("click", () => {
+
+document.addEventListener("DOMContentLoaded", () => {
+  btnSend.textContent = "🔍 " + T.send;
+  btnConfig.textContent = "⚙️ " + T.config;
+  btnHistory.textContent = "📜 " + T.HISTORY;
+});
+
+btnHistory.addEventListener("click", () => {
   chrome.tabs.create({
     url: chrome.runtime.getURL("history.html"),
   });
 });
 
-document.addEventListener("DOMContentLoaded", () => {
-  btnSend.textContent = "🔍 " + T.send;
-  btnConfig.textContent = "⚙️ " + T.config;
-});
 
 function render(msg, cls = "") {
   result.className = `status ${cls}`;

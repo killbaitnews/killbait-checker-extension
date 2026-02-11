@@ -69,7 +69,7 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
           message = "INFO_PENDING_PROCESS";
           data = { rid: ridText };
         } else {
-          message = "❌ Respuesta inesperada del servidor.";
+          message = "ERR_UNEXPECTED_RESPONSE";
         }
       }
 

@@ -34,6 +34,7 @@ window.T = isSpanish ? {
   TITLE_SETTING: "Configuración:",
   TITLE_HELP: "Ayuda rápida:",
   NO_SERVER_RESPONSE: 'Sin respuesta del servidor.',
+  HISTORY : "Histórico",
   CLEAR_HISTORY: 'Borrar histórico',
   REFRESH_HISTORY: "Refrescar histórico",
   HISTORY_CLEARED: 'Histórico borrado!',
@@ -50,7 +51,9 @@ window.T = isSpanish ? {
   noApiKey: '¿No tienes Clave API?',
   register: 'Regístrate',
   summary: 'Ver resumen',
-  VOTE_OK: '¡Voto registrado!'
+  VOTE_OK: '¡Voto registrado!',
+  apiDetected : 'Clave API detectada desde killbait.com',
+  ERR_UNEXPECTED_RESPONSE : "Respuesta inesperada del servidor"
 }
 :
 {
@@ -83,6 +86,7 @@ window.T = isSpanish ? {
   TITLE_SETTING: "Settings:",
   TITLE_HELP: "Quick help:",
   NO_SERVER_RESPONSE: 'No server response.',
+  HISTORY : "History",
   CLEAR_HISTORY: 'Clear history',
   REFRESH_HISTORY: "Refresh history",
   HISTORY_CLEARED: 'History deleted!',
@@ -99,5 +103,7 @@ window.T = isSpanish ? {
   noApiKey: "Don't have an API Key?",
   register: "Register",
   summary: 'View summary',
-  VOTE_OK: 'Vote recorded!'
+  VOTE_OK: 'Vote recorded!',
+  apiDetected : 'API Key detected from killbait.com',
+  ERR_UNEXPECTED_RESPONSE : "Unexpected server response"
   };
